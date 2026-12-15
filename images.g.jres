@@ -1,0 +1,27 @@
+{
+    "image2": {
+        "data": "hwQIAAgAAAAAAAAAAAAQAAAAEAARERERAAAQAAAAEAAAAAAAAAAAAA==",
+        "mimeType": "image/x-mkcd-f4",
+        "displayName": "fight"
+    },
+    "image3": {
+        "data": "hwQQABAAAAAAAAAAAAAAAAAgIgIAAAAAACAiAgAAAAAAICICAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAICICAAAAAAAgIgIAAAAAACAiAgAAAAAAAAAAAAAAAA==",
+        "mimeType": "image/x-mkcd-f4",
+        "displayName": "REYALP"
+    },
+    "image4": {
+        "data": "hwQIAAgAAAAQEQEAERERABEREQEQEREREBEREREREQEREREAEBEBAA==",
+        "mimeType": "image/x-mkcd-f4",
+        "displayName": "ready soul"
+    },
+    "image1": {
+        "data": "hwQIAAgAAAAgIgIAIiIiACIiIgIgIiIiICIiIiIiIgIiIiIAICICAA==",
+        "mimeType": "image/x-mkcd-f4",
+        "displayName": "soul"
+    },
+    "*": {
+        "mimeType": "image/x-mkcd-f4",
+        "dataEncoding": "base64",
+        "namespace": "myImages"
+    }
+}
